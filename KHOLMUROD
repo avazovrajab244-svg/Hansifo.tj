@@ -1,0 +1,68 @@
+
+<!DOCTYPE html>
+<html lang="tg">
+<head>
+  <meta charset="UTF-8">
+  <title>Hansinfo.tj</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #1e1e2f;
+      color: white;
+      text-align: center;
+      padding-top: 100px;
+    }
+    input[type="password"] {
+      padding: 10px;
+      width: 200px;
+      border: none;
+      border-radius: 5px;
+    }
+    button {
+      padding: 10px 20px;
+      background-color: #4caf50;
+      border: none;
+      color: white;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+    #gallery {
+      display: none;
+      margin-top: 30px;
+    }
+    img {
+      margin: 10px;
+      width: 200px;
+      border-radius: 10px;
+      box-shadow: 0 0 10px #000;
+    }
+  </style>
+</head>
+<body>
+
+<h1>📁 Hansinfo.tj</h1>
+<p>Лутфан парол ворид намоед:</p>
+<input type="password" id="password" placeholder="Password">
+<button onclick="login()">Даромадан</button>
+
+<div id="gallery">
+  <h2>Суратҳои махфӣ</h2>
+  <img src="photo1.jpg" alt="photo1">
+  <img src="photo2.jpg" alt="photo2">
+  <img src="photo3.jpg" alt="photo3">
+</div>
+
+<script>
+  function login() {
+    const pass = document.getElementById("password").value;
+
+if (pass === "KHOLMUROD") {
+      document.getElementById("gallery").style.display = "block";
+    } else {
+      alert("Парол нодуруст аст!");
+    }
+  }
+</script>
+
+</body>
+</html>
